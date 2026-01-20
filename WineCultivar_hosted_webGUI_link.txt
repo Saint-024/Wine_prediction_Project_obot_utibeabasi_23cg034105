@@ -1,0 +1,6 @@
+Name: Obot Utibeabasi
+Matric Number: 23CG034105
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method: Pickle
+Live URL: https://wine-prediction-project-awa-emmanuel.onrender.com/
+GitHub Repository: https://github.com/AwaEmmanuel-lab/Wine_prediction_Project_Awa_Emmanuel_23CE034385
